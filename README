@@ -1,0 +1,7 @@
+# 这是我的第一个git 项目
+
+这是一个测试库，用于学习Git和GitHub的基本操作
+
+## 如何使用
+- 克隆仓库：'git clone https://github.com/fz2070819-prog/my-test-repo.git'
+- 查看提交记录：'git log'
